@@ -1,0 +1,70 @@
+create table Employee(
+id serial primary key,
+emp_dept varchar,
+emp_name varchar,
+age integer not null,
+date_of_joining date,
+salary float not null
+)
+select* from Employee
+insert into Employee(emp_dept,emp_name,age,date_of_joining,salary)
+values('IT','Anita',23,'01-01-2025',30000)
+insert into Employee(emp_dept,emp_name,age,date_of_joining,salary)
+values('IT','Asmita',26,'01-01-2025',36000),
+('Marketing','chitransha',26,'01-01-2025',30000),
+('Accounting','chinmay',30,'02-01-2025',40000),
+('Sales','tarun',40,'02-01-2025',50000),
+('Engineering','kanika',38,'03-01-2025',60000),
+('Marketing','namrata',34,'03-01-2025',70000),
+('Engineering','amruta',35,'03-01-2025',55000),
+('IT','smita',32,'03-01-2025',65000),
+('Marketing','rahul',36,'04-01-2025',70000),
+('IT','radhika',40,'05-01-2025',80000),
+('Accounting','priya',45,'04-01-2025',60000),
+('Engineering','diyanshi',37,'06-01-2025',40000),
+('Human Resources','anushka',37,'04-01-2025',30000),
+('Sales','smaira',35,'05-01-2025',33000),
+('IT','piyanshu',43,'05-01-2025',50000),
+('Human Resources','rajendra',36,'04-01-2025',40000),
+('Marketing','anaga',30,'06-01-2025',30000),
+('Accounting','samrudhi',40,'06-01-2025',40000),
+('IT','khushi',35,'06-01-2025',50000),
+('Engineering','shravani',32,'06-01-2025',60000),
+('Marketing','shradha',34,'07-01-2025',70000),
+('Human Resources','shivani',45,'07-01-2025',80000),
+('Sales','himanshu',34,'07-01-2025',50000),
+('IT','devansh',36,'08-01-2025',30000),
+('Human Resource','samir',38,'08-01-2025',40000),
+('IT','aditya',24,'08-01-2025',30000),
+('IT','alisha',28,'09-01-2025',30000),
+('IT','surbhi',37,'09-01-2025',40000),
+('Engineering','mayur',34,'09-01-2025',50000),
+('Marketing','shruti',34,'09-01-2025',60000),
+('IT','shreya',44,'09-01-2025',50000),
+('IT','samiksha',34,'06-01-2025',30000),
+('Sales','sayli',45,'06-01-2025',40000),
+('Sales','kishor',34,'08-01-2025',50000),
+('IT','anupam',35,'08-01-2025',30000),
+('Engineering','anupama',43,'10-01-2025',40000),
+('Marketing','sumit',33,'10-01-2025',50000),
+('Finance','panjak',43,'10-01-2025',60000),
+('Human Resources','gaurav',45,'10-01-2025',56000),
+('Accounting','praneet',44,'09-01-2025',76000),
+('Finance','pravin',30,'02-01-2025',45000),
+('Marketing','shubham',32,'02-01-2025',35000),
+('Sales','mayuri',44,'10-01-2025',34000),
+('Finance','radha',39,'10-01-2025',33000),
+('Sales','anuradha',43,'03-01-2025',54000),
+('Finance','krutika',33,'03-01-2025',55000),
+('Human Resources','neha',29,'03-01-2025',56000),
+('Marketing','nitika',38,'03-01-2025',56000),
+('IT','piyush',45,'03-01-2025',57000),
+('Finance','payal',31,'03-01-2025',60000),
+('IT','priyanka',30,'03-01-2025',70000),
+('Marketing','darshana',35,'03-01-2025',80000),
+('Sales','aman',36,'03-01-2025',65000)
+select*from Employee
+
+
+
+
